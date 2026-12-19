@@ -6,4 +6,4 @@ Each release has the built packages for its version as assets, along with the li
 
 ## Licence
 
-Using lanmind requires a licence agreement with Scramble Tools.
+lanmind is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). It is free for any noncommercial purpose. Commercial use needs a separate licence from Scramble Tools.
